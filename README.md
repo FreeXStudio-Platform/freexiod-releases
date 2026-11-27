@@ -2,7 +2,9 @@
 
 FreeXiod connects a Mac to an Android phone’s mobile data over a USB cable. Its native menu-bar app controls a userspace RNDIS networking engine. You decide when tethering starts and whether the Mac should prefer the phone over Wi-Fi.
 
-Preview 1.0.0-preview.2 (bundle version 1.0.0, build 2) targets macOS 13 or later on Apple silicon and Intel, and RNDIS-capable Android 10 or later. The preview is free. Future versions may be paid. [Download build 2](https://github.com/FreeXStudio-Platform/freexiod-releases/releases/tag/v1.0.0-preview.2). This preview is ad-hoc signed and has no Apple Developer ID signature or notarization. macOS may block first launch. Keep Gatekeeper enabled.
+**Public beta 1.0.0-preview.3 (bundle version 1.0.0, build 3)** targets macOS 13 or later on Apple silicon and Intel, and RNDIS-capable Android 10 or later. The beta is free. Future versions may be paid. [Download build 3](https://github.com/FreeXStudio-Platform/freexiod-releases/releases/tag/v1.0.0-preview.3). This beta is ad-hoc signed and has no Apple Developer ID signature or notarization. macOS may block first launch. Keep Gatekeeper enabled. [Build 2](https://github.com/FreeXStudio-Platform/freexiod-releases/releases/tag/v1.0.0-preview.2) remains available unchanged; build 3 uses the same connection service, so an installed service does not need reinstalling.
+
+> **Not yet verified on real hardware:** first-attempt DHCP (the first connection may need one USB tethering off/on retry), sleep and wake, repeated reconnects and replug, extended stability, and Intel and macOS 13 runtime. These parts are included so testers can try them, report problems and suggest fixes. Keep another internet connection available while testing.
 
 ## Verify your download
 
@@ -13,6 +15,10 @@ Download the ZIP and SHA256SUMS from the same release. In the download folder ru
 Use a data-capable cable and unlock the phone. The app uses macOS Installer to request administrator approval for its background connection service. Enable USB tethering on the phone and select **Enable tethering** in FreeXiod. A cable connection alone does not mean the Mac is using mobile data. Check the selected route before enabling **Prefer the phone’s internet**.
 
 Closing the window leaves the menu-bar app running. Quitting ends tethering. Reopening starts disabled. To remove the service, turn off tethering and run `sudo /Library/PrivilegedHelperTools/com.freexstudio.freexiod.engine uninstall`, then quit and remove the app.
+
+## Find bugs, send fixes, earn rewards
+
+We welcome testers, bug hunters and developers. Report a bug, a security problem or a fix privately to **Admin@freexstudio.com** and include your wallet address in that email if you want a reward. Accepted reports and fixes earn special FreeXStudio rewards, and donors receive special supporter rewards. Never post wallet addresses or security details publicly. Rewards are discretionary; read the [Bug Hunter and Contributor Rewards terms](REWARDS.md) and [how to contribute](CONTRIBUTING.md).
 
 ## Compatibility and feedback
 

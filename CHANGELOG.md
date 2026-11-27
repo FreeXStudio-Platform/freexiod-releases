@@ -1,5 +1,12 @@
 # FreeXiod changelog
 
+## 1.0.0-preview.3 · Build 3 · public beta
+
+### November 28, 2026
+Published build 3 as a free, ad-hoc signed public beta. It keeps the build 2 networking engine and connection service byte for byte, so an installed service does not need reinstalling. The app executable no longer contains development-machine paths. The app carries the public beta license, with correct locations for the third-party license texts, a good-faith testing permission and contribution terms. The About tab and diagnostics show the new version. Opened the FreeXStudio Bug Hunter and Contributor Rewards programme.
+
+Not yet verified on hardware: first-attempt DHCP, sleep and wake, repeated reconnects and replug, extended stability, and Intel and macOS 13 runtime. Build 2 and its checksum are unchanged.
+
 ## 1.0.0-preview.2 · Build 2
 
 ### November 28, 2026

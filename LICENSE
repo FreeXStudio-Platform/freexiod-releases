@@ -1,8 +1,18 @@
-FreeXiod preview license
+FreeXiod public beta license
 Copyright 2026 FreeXStudio. All rights reserved.
 
-FreeXStudio grants the recipient a personal, non-exclusive license to install and use the official, unmodified FreeXiod preview at no charge. Future versions may carry different prices and terms.
+1. Ownership. The FreeXiod application code, artwork, branding and documentation are the property of FreeXStudio. This license gives you no ownership of them.
 
-Except where applicable law permits otherwise, you may not sell, redistribute, sublicense, modify, reverse engineer or create derivative works of the proprietary application, artwork or documentation. You may not remove ownership notices or use FreeXStudio names or marks to present another build as official. You may link to this repository, submit feedback and report problems.
+2. Free beta use. FreeXStudio grants you a personal, non-exclusive, non-transferable and revocable license to install and use official, unmodified FreeXiod beta builds at no charge. Official builds are published only by the FreeXStudio-Platform organization on GitHub and linked from freexstudio.com. Future versions may carry different prices and terms.
 
-The networking engine and fonts are governed separately by the licenses in licenses/. Those grants continue to apply to the respective components. The preview is provided as is, without warranties to the extent permitted by law. Contact Admin@freexstudio.com for other permissions.
+3. Restrictions. Except where applicable law permits otherwise, you may not sell, resell, rent, redistribute, sublicense, modify, reverse engineer or create derivative works of the proprietary application, artwork or documentation. You may not remove ownership notices or use FreeXStudio names or marks to present another build as official.
+
+4. Good-faith testing. You may test and analyze official builds on your own Mac, phone and network to find and privately report bugs or security problems under the FreeXStudio Bug Hunter and Contributor Rewards terms published at freexstudio.com/legal and in the public release repository. Section 3 does not prevent that testing. It does not permit you to publish, sell or distribute modified builds.
+
+5. Your submissions. If you send FreeXStudio a fix, patch, idea or report, you confirm that you may share it and grant FreeXStudio a perpetual, irrevocable, worldwide, royalty-free license to use, modify, incorporate and distribute it. FreeXStudio has no obligation to use it. Submitting it gives you no rights in FreeXiod.
+
+6. Third-party components. The networking engine is derived from rndis-tether and remains licensed under the MIT License. The Saira, Archivo and Space Mono fonts are licensed under the SIL Open Font License 1.1. In the app those texts are ENGINE_LICENSE.txt and the files in Fonts. In the public repository they are in licenses/. Those licenses apply to their components, and this license does not restrict rights they grant.
+
+7. Beta status and warranty. This is a beta for testing. Some features have not completed hardware verification, as listed in the release notes. Keep another internet connection available. The software is provided as is, without warranties, to the extent permitted by law. To the extent permitted by law, FreeXStudio is not liable for indirect or consequential loss, lost data or mobile data charges arising from its use.
+
+Contact Admin@freexstudio.com for other permissions.
