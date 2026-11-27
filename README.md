@@ -19,3 +19,5 @@ Closing the window leaves the menu-bar app running. Quitting ends tethering. Reo
 A Samsung phone completed a phone-bound HTTPS request after one USB tethering off/on retry. Sleep/wake, repeated reconnects, extended stability and Intel runtime compatibility remain open. The app performs no automatic internet probes. USB debugging and a phone-side companion app are unnecessary.
 
 Use Issues for reproducible bugs and Discussions for comments. Include your macOS and Android versions, phone model, expected result and what happened. Remove network addresses, device identifiers and credentials. See [security reporting](SECURITY.md), [release history](CHANGELOG.md), [terms](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+Before installing, read the [user acknowledgment](USER_ACKNOWLEDGMENT.md) and [privacy notice](PRIVACY.md). [Report a problem](https://github.com/FreeXStudio-Platform/freexiod-releases/issues) or [leave a comment](https://github.com/FreeXStudio-Platform/freexiod-releases/discussions).

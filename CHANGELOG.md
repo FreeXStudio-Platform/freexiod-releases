@@ -10,3 +10,8 @@ Verified Samsung USB internet access after retrying the first DHCP negotiation. 
 
 ### November 9, 2026
 Established the native macOS project and recorded component provenance. Integrated the MIT-licensed RNDIS engine and portable sanitizer tests. Added the Cable Arc artwork, universal preview packaging, bundled fonts, menu-bar access and optional donation information. Refined the layout and exposed phone routing preference separately from enabling tethering. Added an explicit enable switch, app-lifetime control and watchdog cleanup. Quieted routine status polling so it no longer interrupts controls.
+
+### November 28, 2026 documentation update
+Added the build 2 privacy notice and user acknowledgment, including what diagnostic exports contain, how routing affects mobile data usage and how the public preview license applies to this build. The binary and its published checksum are unchanged.
+
+The build 2 audit identified development-machine paths in executable metadata. See [privacy](PRIVACY.md). A clean successor package needs a distinct build identity, signature, checksum and validation.
