@@ -1,0 +1,1 @@
+Report suspected security problems privately to Admin@freexstudio.com. Include the build number, affected component and observed impact. Keep sensitive diagnostics out of public issues. This preview installs a privileged macOS service. Obtain releases through the official FreeXStudio-Platform organization.

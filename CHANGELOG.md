@@ -1,0 +1,12 @@
+# FreeXiod changelog
+
+## 1.0.0-preview.2 · Build 2
+
+### November 28, 2026
+Opened the public documentation and feedback repository. Documented the current free preview terms, security contact, compatibility and third-party licenses.
+
+### November 10, 2026
+Verified Samsung USB internet access after retrying the first DHCP negotiation. Verified switching from phone preference back to automatic routing, closing the window, quitting, reopening disabled and cleanup after an app crash. Wi-Fi internet access was restored. Extended stability, sleep/wake, repeated replug and Intel runtime testing remain open.
+
+### November 9, 2026
+Established the native macOS project and recorded component provenance. Integrated the MIT-licensed RNDIS engine and portable sanitizer tests. Added the Cable Arc artwork, universal preview packaging, bundled fonts, menu-bar access and optional donation information. Refined the layout and exposed phone routing preference separately from enabling tethering. Added an explicit enable switch, app-lifetime control and watchdog cleanup. Quieted routine status polling so it no longer interrupts controls.
