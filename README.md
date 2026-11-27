@@ -2,7 +2,11 @@
 
 FreeXiod connects a Mac to an Android phone’s mobile data over a USB cable. Its native menu-bar app controls a userspace RNDIS networking engine. You decide when tethering starts and whether the Mac should prefer the phone over Wi-Fi.
 
-Preview 1.0.0-preview.2 (bundle version 1.0.0, build 2) targets macOS 13 or later on Apple silicon and Intel, and RNDIS-capable Android 10 or later. The preview is free. Future versions may be paid. The public binary is pending publisher signing. Development builds currently use an ad-hoc signature.
+Preview 1.0.0-preview.2 (bundle version 1.0.0, build 2) targets macOS 13 or later on Apple silicon and Intel, and RNDIS-capable Android 10 or later. The preview is free. Future versions may be paid. [Download build 2](https://github.com/FreeXStudio-Platform/freexiod-releases/releases/tag/v1.0.0-preview.2). This preview is ad-hoc signed and has no Apple Developer ID signature or notarization. macOS may block first launch. Keep Gatekeeper enabled.
+
+## Verify your download
+
+Download the ZIP and SHA256SUMS from the same release. In the download folder run `shasum -a 256 -c SHA256SUMS`. Continue only if the ZIP reports OK. The checksum confirms the archive matches the published bytes.
 
 ## Using the preview
 

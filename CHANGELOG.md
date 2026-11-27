@@ -3,7 +3,7 @@
 ## 1.0.0-preview.2 · Build 2
 
 ### November 28, 2026
-Opened the public documentation and feedback repository. Documented the current free preview terms, security contact, compatibility and third-party licenses.
+Published build 2 as a free, ad-hoc signed macOS preview with a SHA-256 checksum. Opened the public documentation and feedback repository. Documented the current free preview terms, security contact, compatibility and third-party licenses.
 
 ### November 10, 2026
 Verified Samsung USB internet access after retrying the first DHCP negotiation. Verified switching from phone preference back to automatic routing, closing the window, quitting, reopening disabled and cleanup after an app crash. Wi-Fi internet access was restored. Extended stability, sleep/wake, repeated replug and Intel runtime testing remain open.
