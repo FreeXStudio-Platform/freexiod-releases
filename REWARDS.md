@@ -15,7 +15,7 @@ Public GitHub Issues and Discussions remain open for general feedback, but rewar
 
 ## What we are looking for
 
-Reproducible bugs, crashes, data loss, security and privacy problems, compatibility results on Macs and phones we have not tested, and working fixes. Areas each release lists as **not yet verified** are especially welcome. For FreeXiod build 4 these are: first-attempt DHCP, sleep and wake, repeated reconnects and replug, extended stability, and Intel and macOS 13 runtime.
+Reproducible bugs, crashes, data loss, security and privacy problems, compatibility results on Macs and phones we have not tested, and working fixes. Areas each release lists as **not yet verified** are especially welcome. For FreeXiod build 5 these are: first-attempt DHCP, sleep and wake, repeated reconnects and replug, extended stability, and Intel and macOS 13 runtime.
 
 ## Rules for testing
 

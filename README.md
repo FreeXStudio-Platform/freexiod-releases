@@ -2,9 +2,9 @@
 
 FreeXiod connects a Mac to an Android phone’s mobile data over a USB cable. Its native menu-bar app controls a userspace RNDIS networking engine. You decide when tethering starts and whether the Mac should prefer the phone over Wi-Fi.
 
-**Public beta 1.0.0-preview.4 (bundle version 1.0.0, build 4)** targets macOS 13 or later on Apple silicon and Intel, and RNDIS-capable Android 10 or later. The beta is free. Future versions may be paid. [Download build 4](https://github.com/FreeXStudio-Platform/freexiod-releases/releases/tag/v1.0.0-preview.4). The app is ad-hoc signed. macOS may block first launch because the beta lacks Developer ID signing and Apple notarization. Keep Gatekeeper enabled.
+**Public beta 1.0.0-preview.5 (bundle version 1.0.0, build 5)** targets macOS 13 or later on Apple silicon and Intel, and RNDIS-capable Android 10 or later. The beta is free. Future versions may be paid. [Download build 5](https://github.com/FreeXStudio-Platform/freexiod-releases/releases/tag/v1.0.0-preview.5). The app is ad-hoc signed. macOS may block first launch because the beta lacks Developer ID signing and Apple notarization. Keep Gatekeeper enabled.
 
-Build 4 fixes an intermittent engine-version check failure. It uses the same connection engine as build 3. The About panel says “local preview, build 4” because the tested ZIP was promoted directly to public beta. Companion service installation is only needed on Macs that lack the matching service.
+Settings → About and the diagnostic report now show “FreeXiod 1.0.0-preview.5 · public beta, build 5”. Build 5 includes the engine-version check fix from build 4. Macs already running the matching connection service can keep using it.
 
 > **Not yet verified on real hardware:** first-attempt DHCP (the first connection may need one USB tethering off/on retry), sleep and wake, repeated reconnects and replug, extended stability, and Intel and macOS 13 runtime. These parts are included so testers can try them, report problems and suggest fixes. Keep another internet connection available while testing.
 

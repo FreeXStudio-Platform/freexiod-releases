@@ -1,5 +1,11 @@
 # FreeXiod changelog
 
+## 1.0.0-preview.5 · Build 5 · public beta
+
+### December 2, 2026
+
+Settings → About and diagnostics identify this release as “FreeXiod 1.0.0-preview.5 · public beta, build 5”. Both use the version and build number in the app bundle. This release includes build 4’s engine-version check fix and uses the same connection service.
+
 ## 1.0.0-preview.4 · Build 4 · public beta
 
 ### December 2, 2026
