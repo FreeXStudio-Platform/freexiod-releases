@@ -2,7 +2,9 @@
 
 FreeXiod connects a Mac to an Android phone’s mobile data over a USB cable. Its native menu-bar app controls a userspace RNDIS networking engine. You decide when tethering starts and whether the Mac should prefer the phone over Wi-Fi.
 
-**Public beta 1.0.0-preview.3 (bundle version 1.0.0, build 3)** targets macOS 13 or later on Apple silicon and Intel, and RNDIS-capable Android 10 or later. The beta is free. Future versions may be paid. [Download build 3](https://github.com/FreeXStudio-Platform/freexiod-releases/releases/tag/v1.0.0-preview.3). This beta is ad-hoc signed and has no Apple Developer ID signature or notarization. macOS may block first launch. Keep Gatekeeper enabled. [Build 2](https://github.com/FreeXStudio-Platform/freexiod-releases/releases/tag/v1.0.0-preview.2) remains available unchanged; build 3 uses the same connection service, so an installed service does not need reinstalling.
+**Public beta 1.0.0-preview.4 (bundle version 1.0.0, build 4)** targets macOS 13 or later on Apple silicon and Intel, and RNDIS-capable Android 10 or later. The beta is free. Future versions may be paid. [Download build 4](https://github.com/FreeXStudio-Platform/freexiod-releases/releases/tag/v1.0.0-preview.4). The app is ad-hoc signed. macOS may block first launch because the beta lacks Developer ID signing and Apple notarization. Keep Gatekeeper enabled.
+
+Build 4 fixes an intermittent engine-version check failure. It uses the same connection engine as build 3. The About panel says “local preview, build 4” because the tested ZIP was promoted directly to public beta. Companion service installation is only needed on Macs that lack the matching service.
 
 > **Not yet verified on real hardware:** first-attempt DHCP (the first connection may need one USB tethering off/on retry), sleep and wake, repeated reconnects and replug, extended stability, and Intel and macOS 13 runtime. These parts are included so testers can try them, report problems and suggest fixes. Keep another internet connection available while testing.
 
