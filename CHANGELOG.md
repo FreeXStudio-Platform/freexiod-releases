@@ -1,5 +1,11 @@
 # FreeXiod changelog
 
+## 1.0.0-preview.4 · Build 4 · public beta
+
+### December 2, 2026
+
+Fixed a timing bug that could make the app report a version mismatch when the engine had returned its correct version. The app now reads all output through the end of the pipe and waits for the process to finish. The engine remains at 1.0.0-preview.2. The release ZIP is the tested build whose About panel says “local preview, build 4.”
+
 ## 1.0.0-preview.3 · Build 3 · public beta
 
 ### November 28, 2026
